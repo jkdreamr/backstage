@@ -5,7 +5,7 @@ import {
   EntityContentLayoutProps,
 } from '@backstage/plugin-catalog-react/alpha';
 
-const OverviewLayout = (props: EntityContentLayoutProps) => {
+export const OverviewLayout = (props: EntityContentLayoutProps) => {
   const infoCards = props.cards.filter(c => c.type === 'info');
   const contentCards = props.cards.filter(c => c.type === 'content');
   const ungroupedCards = props.cards.filter(c => !c.type);
